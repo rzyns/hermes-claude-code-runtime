@@ -1,0 +1,5 @@
+name: claude-code-runtime
+version: 0.1.0
+description: "Delegated Claude Code runtime surface with profile-scoped evidence and no default live authority."
+author: "Janusz + Hermes"
+hooks: []

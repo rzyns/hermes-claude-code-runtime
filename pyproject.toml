@@ -1,0 +1,10 @@
+[project]
+license = { text = "MIT" }
+name = "claude-code-runtime"
+version = "0.1.0"
+description = "Hermes plugin for delegated Claude Code runtime workflows"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
